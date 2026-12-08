@@ -11,16 +11,22 @@ import {
   ChevronDown,
   Facebook,
   Heart,
+  HeartPulse,
   Instagram,
-  Leaf,
   MapPin,
   Menu,
   Milk,
   Phone,
+  Scale,
   ShieldCheck,
+  Sparkles,
   Sprout,
+  Stethoscope,
+  Target,
+  TrendingUp,
   Truck,
   X,
+  Wheat,
 } from "lucide-react";
 
 const appsScriptUrl = import.meta.env.VITE_GOOGLE_APPS_SCRIPT_URL?.trim() ?? "";
@@ -38,49 +44,49 @@ const products = [
   {
     id: "annapurna",
     name: "Annapurna",
-    image: "/images/annapurna.jpg",
+    image: "/images/annapurna-pack.png",
     accent: "purple",
   },
   {
     id: "doodhSamrat",
     name: "Doodh Samrat",
-    image: "/images/doodh-samrat.jpg",
+    image: "/images/doodh-samrat-pack.png",
     accent: "orange",
   },
   {
     id: "maharaja",
     name: "Maharaja",
-    image: "/images/maharaja.jpg",
+    image: "/images/maharaja-pack.png",
     accent: "violet",
   },
   {
     id: "hirkani",
     name: "Hirkani",
-    image: "/images/hirkani.jpg",
+    image: "/images/hirkani-pack.png",
     accent: "red",
   },
   {
     id: "sukanyaI",
     name: "Sukanya I",
-    image: "/images/sukanya-i.jpg",
+    image: "/images/sukanya-i-pack.png",
     accent: "green",
   },
   {
     id: "sukanyaII",
     name: "Sukanya II",
-    image: "/images/sukanya-ii.jpg",
+    image: "/images/sukanya-ii-pack.png",
     accent: "purple",
   },
   {
     id: "garbhashakti",
     name: "Garbhashakti",
-    image: "/images/garbhashakti.jpg",
+    image: "/images/garbhashakti-pack.png",
     accent: "pink",
   },
   {
     id: "tranzistar",
     name: "Tranzistar",
-    image: "/images/tranzistar.jpg",
+    image: "/images/tranzistar-pack.png",
     accent: "orange",
   },
 ];
@@ -91,11 +97,19 @@ const articles = [
   { id: "calving", number: "03", readTime: 5 },
 ];
 
+const productionSteps = [
+  { id: "assess", icon: HeartPulse },
+  { id: "advice", icon: Stethoscope },
+  { id: "choose", icon: Wheat },
+  { id: "portion", icon: Scale },
+  { id: "cleanliness", icon: Sparkles },
+  { id: "milkQuality", icon: TrendingUp },
+];
+
 const navigation = [
   ["nav.home", "#home"],
   ["nav.products", "#products"],
   ["nav.about", "#about"],
-  ["nav.distributor", "#distributor"],
   ["nav.journal", "#journal"],
   ["nav.contact", "#contact"],
 ];
@@ -105,9 +119,7 @@ function BrandMark({ light = false }) {
 
   return (
     <a className={`brand${light ? " brand--light" : ""}`} href="#home" aria-label={t("brand.homeLabel")}>
-      <span className="brand__symbol" aria-hidden="true">
-        <Sprout size={24} strokeWidth={1.8} />
-      </span>
+      <img className="brand__logo" src="/images/krushi-kranti-logo.png" alt="" />
       <span className="brand__text">
         <strong>KRUSHI KRANTI</strong>
         <span>{t("brand.tagline")}</span>
@@ -126,7 +138,7 @@ function SectionHeading({ eyebrow, title, copy, centered = false }) {
   );
 }
 
-function Header() {
+function Header({ onOpenDistributor }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const { t, i18n } = useTranslation();
 
@@ -184,9 +196,16 @@ function Header() {
               {t("language.marathi")}
             </button>
           </div>
-          <a className="nav-cta" href="#distributor" onClick={() => setMenuOpen(false)}>
+          <button
+            className="nav-cta"
+            type="button"
+            onClick={() => {
+              setMenuOpen(false);
+              onOpenDistributor();
+            }}
+          >
             {t("nav.distributor")} <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
+          </button>
         </nav>
       </div>
     </header>
@@ -199,7 +218,7 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="container hero__inner">
-        <div className="hero__copy">
+        <div className="hero__copy" data-reveal="left">
           <div className="hero__eyebrow">
             <span className="eyebrow-line" />
             {t("hero.eyebrow")}
@@ -223,7 +242,7 @@ function Hero() {
             {t("hero.proof")}
           </div>
         </div>
-        <div className="hero__visual">
+        <div className="hero__visual" data-reveal="right">
           <div className="hero__image-frame">
             <img
               src="/images/hero-farmer.jpg"
@@ -232,7 +251,7 @@ function Hero() {
             />
             <div className="hero__image-shade" />
             <div className="hero__image-note">
-              <span className="note-icon"><Leaf size={17} /></span>
+              <span className="note-icon"><Milk size={17} /></span>
               <span>
                 <strong>{t("hero.imageNoteTitle")}</strong>
                 <small>{t("hero.imageNoteCopy")}</small>
@@ -242,7 +261,7 @@ function Hero() {
           <div className="hero__stamp">
             <span>{t("hero.stampLine")}</span>
             <strong>{t("hero.stampWord")}</strong>
-            <Sprout size={20} aria-hidden="true" />
+            <Milk size={20} aria-hidden="true" />
           </div>
           <span className="hero__spark hero__spark--one" aria-hidden="true">✳</span>
           <span className="hero__spark hero__spark--two" aria-hidden="true">✳</span>
@@ -261,7 +280,7 @@ function ProductCard({ product, index }) {
   const productKey = `products.items.${product.id}`;
 
   return (
-    <article className={`product-card product-card--${product.accent}`}>
+    <article className={`product-card product-card--${product.accent}`} data-reveal="up">
       <div className="product-card__image">
         <span className="product-card__number">{String(index + 1).padStart(2, "0")}</span>
         <img src={product.image} alt={`${product.name} ${t("products.feedBagAlt")}`} loading="lazy" />
@@ -287,7 +306,7 @@ function Products() {
   return (
     <section className="section products" id="products">
       <div className="container">
-        <div className="products__top">
+        <div className="products__top" data-reveal="up">
           <SectionHeading
             eyebrow={t("products.eyebrow")}
             title={<>{t("products.titleFirst")} <span>{t("products.titleSecond")}</span></>}
@@ -303,6 +322,45 @@ function Products() {
           ))}
         </div>
         <p className="products__disclaimer">{t("products.disclaimer")}</p>
+        <a className="products__steps-link" href="#milk-production">
+          {t("products.stepsLink")} <ArrowRight size={15} />
+        </a>
+      </div>
+    </section>
+  );
+}
+
+function ProductionSteps() {
+  const { t } = useTranslation();
+
+  return (
+    <section className="section production-steps" id="milk-production">
+      <div className="container">
+        <div className="production-steps__top" data-reveal="up">
+          <SectionHeading
+            eyebrow={t("productionSteps.eyebrow")}
+            title={<>{t("productionSteps.titleFirst")} <span>{t("productionSteps.titleSecond")}</span></>}
+            copy={t("productionSteps.copy")}
+          />
+        </div>
+        <div className="production-steps__grid">
+          {productionSteps.map(({ id, icon: Icon }, index) => (
+            <article className="production-step" key={id} data-reveal="up">
+              <div className="production-step__top">
+                <span className="production-step__icon"><Icon size={21} /></span>
+                <span className="production-step__number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <h3>{t(`productionSteps.items.${id}.title`)}</h3>
+              <p>{t(`productionSteps.items.${id}.copy`)}</p>
+            </article>
+          ))}
+        </div>
+        <p className="production-steps__note" data-reveal="up">
+          <ShieldCheck size={17} aria-hidden="true" />
+          {t("productionSteps.note")}
+        </p>
       </div>
     </section>
   );
@@ -314,7 +372,7 @@ function About() {
   return (
     <section className="section about" id="about">
       <div className="container about__grid">
-        <div className="about__visual">
+        <div className="about__visual" data-reveal="left">
           <div className="about__image">
             <img
               src="/images/hero-farmer.jpg"
@@ -322,7 +380,7 @@ function About() {
               loading="lazy"
             />
             <div className="about__image-caption">
-              <Sprout size={18} />
+              <Milk size={18} />
               <span>{t("about.imageCaption")}</span>
             </div>
           </div>
@@ -331,7 +389,7 @@ function About() {
             <span>{t("about.badgeFirst")}<br />{t("about.badgeSecond")}</span>
           </div>
         </div>
-        <div className="about__content">
+        <div className="about__content" data-reveal="right">
           <SectionHeading
             eyebrow={t("about.eyebrow")}
             title={<>{t("about.titleFirst")}<br /><span>{t("about.titleSecond")}</span></>}
@@ -360,31 +418,64 @@ function About() {
               </div>
             </div>
           </div>
+          <div className="about-director">
+            <img src="/images/director-revan-jadhav.png" alt="" loading="lazy" />
+            <span>
+              <small>{t("about.directorRole")}</small>
+              <strong>{t("about.directorName")}</strong>
+            </span>
+          </div>
           <a className="button button--outline" href="#contact">
             {t("about.teamButton")} <ArrowRight size={16} />
           </a>
         </div>
       </div>
-      <div className="container mission-strip">
-        <div>
-          <span className="mission-strip__icon"><Sprout size={20} /></span>
-          <span><small>{t("about.missionEyebrow")}</small><strong>{t("about.missionTitle")}</strong></span>
-        </div>
-        <span className="mission-strip__divider" />
-        <p>{t("about.missionCopy")}</p>
+      <div className="container purpose-grid" data-reveal="up">
+        <article className="purpose-card">
+          <span className="purpose-card__icon"><Sprout size={21} /></span>
+          <small>{t("about.missionEyebrow")}</small>
+          <h3>{t("about.missionTitle")}</h3>
+          <p>{t("about.missionCopy")}</p>
+        </article>
+        <article className="purpose-card purpose-card--vision">
+          <span className="purpose-card__icon"><Target size={21} /></span>
+          <small>{t("about.visionEyebrow")}</small>
+          <h3>{t("about.visionTitle")}</h3>
+          <p>{t("about.visionCopy")}</p>
+        </article>
       </div>
     </section>
   );
 }
 
-function DistributorApplication() {
+function DistributorApplication({ isOpen, onClose }) {
+  const dialogRef = useRef(null);
   const formRef = useRef(null);
   const frameRef = useRef(null);
   const requestIdRef = useRef("");
   const timeoutRef = useRef(null);
   const productGroupRef = useRef(null);
   const [submission, setSubmission] = useState({ status: "idle", message: "" });
+  const [step, setStep] = useState(0);
   const { t, i18n } = useTranslation();
+  const stepKeys = ["personal", "business", "location", "capability"];
+
+  useEffect(() => {
+    if (!isOpen) return undefined;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    function handleKeyDown(event) {
+      if (event.key === "Escape" && submission.status !== "pending") onClose();
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isOpen, onClose, submission.status]);
 
   useEffect(() => {
     function handleResponse(event) {
@@ -408,6 +499,7 @@ function DistributorApplication() {
 
       if (data.ok) {
         formRef.current?.reset();
+        setStep(0);
         productGroupRef.current?.querySelector("input")?.setCustomValidity(
           t("distributor.form.selectProductError"),
         );
@@ -459,30 +551,80 @@ function DistributorApplication() {
     }, 30000);
   }
 
+  function goToNextStep() {
+    const activeStep = formRef.current?.querySelectorAll(".distributor-form__section")[step];
+    const invalidField = Array.from(activeStep?.querySelectorAll("input, select, textarea") ?? [])
+      .find((field) => !field.checkValidity());
+    if (invalidField) {
+      invalidField.reportValidity();
+      return;
+    }
+    setStep((currentStep) => Math.min(currentStep + 1, stepKeys.length - 1));
+  }
+
   useEffect(() => {
     productGroupRef.current
       ?.querySelector("input")
       ?.setCustomValidity(t("distributor.form.selectProductError"));
   }, [t]);
 
-  return (
-    <section className="section distributor" id="distributor">
-      <div className="container">
-        <div className="distributor__intro">
-          <div className="distributor__heading">
-            <span className="eyebrow">{t("distributor.eyebrow")}</span>
-            <h2>{t("distributor.titleFirst")} <span>{t("distributor.titleSecond")}</span></h2>
-            <p>{t("distributor.intro")}</p>
-          </div>
-          <div className="distributor__note">
-            <span className="distributor__note-icon"><MapPin size={20} /></span>
-            <span>
-              <strong>{t("distributor.noteTitle")}</strong>
-              <small>{t("distributor.noteCopy")}</small>
-            </span>
-          </div>
-        </div>
+  useEffect(() => {
+    if (isOpen) dialogRef.current?.scrollTo(0, 0);
+  }, [isOpen, step]);
 
+  if (!isOpen) return null;
+
+  return (
+    <div className="dialog-backdrop distributor-backdrop" onMouseDown={(event) => {
+      if (event.target === event.currentTarget && submission.status !== "pending") onClose();
+    }}>
+      <section
+        ref={dialogRef}
+        className="distributor-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="distributor-title"
+      >
+        <button
+          className="article-dialog__close"
+          type="button"
+          autoFocus
+          onClick={onClose}
+          aria-label={t("distributor.form.close")}
+          disabled={submission.status === "pending"}
+        >
+          <X size={20} />
+        </button>
+        <div className="distributor-dialog__heading">
+          <span className="distributor-dialog__brandmark" aria-hidden="true">
+            <Sprout size={21} strokeWidth={1.8} />
+          </span>
+          <div>
+            <span className="eyebrow">{t("distributor.eyebrow")}</span>
+            <h2 id="distributor-title">
+              {t("distributor.titleFirst")} <span>{t("distributor.titleSecond")}</span>
+            </h2>
+          </div>
+          <p>{t("distributor.intro")}</p>
+        </div>
+        <div
+          className="distributor-steps"
+          aria-label={t("distributor.form.stepProgress", {
+            current: step + 1,
+            total: stepKeys.length,
+          })}
+        >
+          {stepKeys.map((key, index) => (
+            <div
+              className={`distributor-steps__item${index === step ? " is-active" : ""}${index < step ? " is-complete" : ""}`}
+              key={key}
+              aria-current={index === step ? "step" : undefined}
+            >
+              <span>{index < step ? <Check size={14} /> : `0${index + 1}`}</span>
+              <small>{t(`distributor.sections.${key}`)}</small>
+            </div>
+          ))}
+        </div>
         <form
           ref={formRef}
           className="distributor-form"
@@ -497,7 +639,7 @@ function DistributorApplication() {
             <input name="website" tabIndex="-1" autoComplete="off" />
           </label>
 
-          <fieldset className="distributor-form__section">
+          <fieldset className="distributor-form__section" hidden={step !== 0}>
             <legend><span>01</span> {t("distributor.sections.personal")}</legend>
             <div className="distributor-fields">
               <label>
@@ -519,7 +661,7 @@ function DistributorApplication() {
             </div>
           </fieldset>
 
-          <fieldset className="distributor-form__section">
+          <fieldset className="distributor-form__section" hidden={step !== 1}>
             <legend><span>02</span> {t("distributor.sections.business")}</legend>
             <div className="distributor-fields">
               <label>
@@ -561,7 +703,7 @@ function DistributorApplication() {
             </div>
           </fieldset>
 
-          <fieldset className="distributor-form__section">
+          <fieldset className="distributor-form__section" hidden={step !== 2}>
             <legend><span>03</span> {t("distributor.sections.location")}</legend>
             <div className="distributor-fields">
               <label>
@@ -591,7 +733,7 @@ function DistributorApplication() {
             </div>
           </fieldset>
 
-          <fieldset className="distributor-form__section">
+          <fieldset className="distributor-form__section" hidden={step !== 3}>
             <legend><span>04</span> {t("distributor.sections.capability")}</legend>
             <div className="distributor-fields">
               <label>
@@ -686,22 +828,45 @@ function DistributorApplication() {
             </div>
           </fieldset>
 
-          <label className="distributor-consent">
-            <input type="checkbox" name="consent" value="Yes" required />
-            <span className="distributor-consent__box"><Check size={13} /></span>
-            <span>
-              {t("distributor.form.consent")} <span className="required">*</span>
-            </span>
-          </label>
+          {step === stepKeys.length - 1 && (
+            <label className="distributor-consent">
+              <input type="checkbox" name="consent" value="Yes" required />
+              <span className="distributor-consent__box"><Check size={13} /></span>
+              <span>
+                {t("distributor.form.consent")} <span className="required">*</span>
+              </span>
+            </label>
+          )}
 
-          <button
-            className="button button--primary distributor-form__submit"
-            type="submit"
-            disabled={submission.status === "pending"}
-          >
-            {submission.status === "pending" ? t("distributor.form.sending") : t("distributor.form.submit")}
-            {submission.status === "pending" ? <CheckCircle2 size={17} /> : <ArrowRight size={17} />}
-          </button>
+          <div className="distributor-form__actions">
+            {step > 0 && (
+              <button
+                className="button button--outline distributor-form__back"
+                type="button"
+                onClick={() => setStep((currentStep) => currentStep - 1)}
+              >
+                {t("distributor.form.back")}
+              </button>
+            )}
+            {step < stepKeys.length - 1 ? (
+              <button
+                className="button button--primary distributor-form__next"
+                type="button"
+                onClick={goToNextStep}
+              >
+                {t("distributor.form.next")} <ArrowRight size={17} />
+              </button>
+            ) : (
+              <button
+                className="button button--primary distributor-form__submit"
+                type="submit"
+                disabled={submission.status === "pending"}
+              >
+                {submission.status === "pending" ? t("distributor.form.sending") : t("distributor.form.submit")}
+                {submission.status === "pending" ? <CheckCircle2 size={17} /> : <ArrowRight size={17} />}
+              </button>
+            )}
+          </div>
           {submission.message && (
             <p className={`distributor-form__status distributor-form__status--${submission.status}`} role={submission.status === "error" ? "alert" : "status"}>
               {submission.status === "success" && <CheckCircle2 size={17} />}
@@ -710,9 +875,7 @@ function DistributorApplication() {
               {submission.message}
             </p>
           )}
-          <p className="distributor-form__privacy">{t("distributor.form.privacy")}</p>
         </form>
-
         <iframe
           ref={frameRef}
           className="distributor-form__response-frame"
@@ -720,8 +883,9 @@ function DistributorApplication() {
           title="Distributor application response"
           tabIndex={-1}
         />
-      </div>
-    </section>
+        <p className="distributor-form__privacy">{t("distributor.form.privacy")}</p>
+      </section>
+    </div>
   );
 }
 
@@ -730,10 +894,10 @@ function JournalCard({ article, onSelect }) {
   const articleKey = `journal.articles.${article.id}`;
 
   return (
-    <article className="journal-card">
+    <article className="journal-card" data-reveal="up">
       <div className={`journal-card__art journal-card__art--${article.number}`}>
         <span className="journal-card__number">{article.number}</span>
-        {article.number === "01" && <Leaf size={46} strokeWidth={1.1} />}
+        {article.number === "01" && <Milk size={46} strokeWidth={1.1} />}
         {article.number === "02" && <Heart size={46} strokeWidth={1.1} />}
         {article.number === "03" && <Milk size={46} strokeWidth={1.1} />}
         <span className="journal-card__art-label">{t("journal.artLabel")}</span>
@@ -793,13 +957,13 @@ function Journal() {
   return (
     <section className="section journal" id="journal">
       <div className="container">
-        <div className="journal__top">
+        <div className="journal__top" data-reveal="up">
           <SectionHeading
             eyebrow={t("journal.eyebrow")}
             title={<>{t("journal.titleFirst")}<br /><span>{t("journal.titleSecond")}</span></>}
             copy={t("journal.copy")}
           />
-          <span className="journal__aside"><Leaf size={17} /> {t("journal.aside")}</span>
+          <span className="journal__aside"><Milk size={17} /> {t("journal.aside")}</span>
         </div>
         <div className="journal-grid">
           {articles.map((article) => (
@@ -837,7 +1001,7 @@ function Contact() {
   return (
     <section className="contact" id="contact">
       <div className="container contact__grid">
-        <div className="contact__copy">
+        <div className="contact__copy" data-reveal="left">
           <span className="eyebrow eyebrow--light">{t("contact.eyebrow")}</span>
           <h2>{t("contact.titleFirst")}<br /><span>{t("contact.titleSecond")}</span></h2>
           <p>{t("contact.copy")}</p>
@@ -847,11 +1011,11 @@ function Contact() {
             <ArrowUpRight size={18} />
           </a>
           <div className="contact__location">
-            <span><Leaf size={18} /></span>
+            <span><Milk size={18} /></span>
             <p>{t("contact.locationFirst")}<br /><strong>{t("contact.locationSecond")}</strong></p>
           </div>
         </div>
-        <form className="contact-form" onSubmit={handleSubmit}>
+        <form className="contact-form" onSubmit={handleSubmit} data-reveal="right">
           <div className="contact-form__heading">
             <span className="eyebrow">{t("contact.formEyebrow")}</span>
             <h3>{t("contact.formTitle")}</h3>
@@ -935,6 +1099,30 @@ function Footer() {
 
 export default function App() {
   const { t, i18n } = useTranslation();
+  const [distributorOpen, setDistributorOpen] = useState(false);
+
+  useEffect(() => {
+    const revealElements = document.querySelectorAll("[data-reveal]");
+    if (!("IntersectionObserver" in window)) {
+      revealElements.forEach((element) => element.classList.add("is-visible"));
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, currentObserver) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            currentObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 },
+    );
+
+    revealElements.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const language = i18n.resolvedLanguage === "mr" ? "mr" : "en";
@@ -946,12 +1134,12 @@ export default function App() {
 
   return (
     <>
-      <Header />
+      <Header onOpenDistributor={() => setDistributorOpen(true)} />
       <main>
         <Hero />
         <section className="promise">
           <div className="container promise__inner">
-            <span><Sprout size={19} /> {t("promise.stages")}</span>
+            <span><BadgeCheck size={19} /> {t("promise.stages")}</span>
             <i />
             <span><Milk size={19} /> {t("promise.dairy")}</span>
             <i />
@@ -959,12 +1147,16 @@ export default function App() {
           </div>
         </section>
         <Products />
+        <ProductionSteps />
         <About />
-        <DistributorApplication />
         <Journal />
         <Contact />
       </main>
       <Footer />
+      <DistributorApplication
+        isOpen={distributorOpen}
+        onClose={() => setDistributorOpen(false)}
+      />
     </>
   );
 }

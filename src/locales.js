@@ -1,13 +1,13 @@
 export const resources = {
   en: {
     meta: {
-      title: "Krushi Kranti Agrovet | Better Nutrition, Brighter Farms",
+      title: "Krushi Kranti Agrovet | Nutrition for Dairy Cattle",
       description:
-        "Thoughtful animal nutrition for healthier livestock and thriving dairy farms. Explore Krushi Kranti Agrovet's complete cattle feed range.",
+        "Complete cattle feed and practical nutrition support for dairy farmers, milking cows, calves and heifers. Discover the Krushi Kranti Agrovet range.",
     },
-    brand: { tagline: "AGROVET · GROWING TOGETHER", homeLabel: "Krushi Kranti Agrovet home" },
+    brand: { tagline: "DAIRY NUTRITION · MADE WITH CARE", homeLabel: "Krushi Kranti Agrovet home" },
     header: {
-      tagline: "Nutrition that moves your farm forward.",
+      tagline: "Made for dairy farmers and their herds.",
       navLabel: "Main navigation",
       openMenu: "Open navigation",
       closeMenu: "Close navigation",
@@ -23,38 +23,39 @@ export const resources = {
       contact: "Contact",
     },
     hero: {
-      eyebrow: "ROOTED IN CARE. MADE FOR GROWTH.",
-      titleFirst: "Better nutrition.",
-      titleSecond: "Brighter farms.",
+      eyebrow: "COMPLETE NUTRITION FOR DAIRY CATTLE",
+      titleFirst: "For healthier herds.",
+      titleSecond: "For dairy families.",
       copy:
-        "Thoughtfully balanced cattle feed for every stage of your animal’s journey—and every step of yours.",
+        "Balanced cattle feed for milking cows, calves and heifers—made for the everyday needs of dairy farmers.",
       productsButton: "Explore our products",
       aboutButton: "Get to know us",
-      proof: "Complete balanced animal nutrition",
+      proof: "A complete range for your dairy herd",
       imageAlt: "Dairy farmer standing with his cow and Krushi Kranti cattle feed",
-      imageNoteTitle: "Care in every serving.",
-      imageNoteCopy: "Nutrition made for farm life.",
+      imageNoteTitle: "Made for every life stage.",
+      imageNoteCopy: "From calves to milking cows.",
       stampLine: "MADE FOR",
-      stampWord: "FARMERS",
-      bottomLine: "GOOD NUTRITION IS A PROMISE THAT GROWS.",
+      stampWord: "DAIRY",
+      bottomLine: "EXCELLENT NUTRITION. ABUNDANT MILK.",
       scrollLabel: "Scroll to products",
     },
     promise: {
-      stages: "Nutrition for every stage",
-      dairy: "Made for dairy farming",
-      farmers: "Farmer-first, always",
+      stages: "From calves to milking cows",
+      dairy: "Complete cattle feed",
+      farmers: "Here for dairy farmers",
     },
     products: {
-      eyebrow: "OUR FEED FAMILY",
-      titleFirst: "The right care, for",
-      titleSecond: "every stage.",
+      eyebrow: "NUTRITION FOR YOUR DAIRY HERD",
+      titleFirst: "Feed for every",
+      titleSecond: "life stage.",
       feedBagAlt: "cattle feed bag",
       copy:
-        "One herd, many needs. Find considered nutrition for calves, growing heifers, milking cows and the moments in between.",
+        "Explore cattle feed for milking cows, calves, heifers and cows through the transition period—support for every stage of a dairy herd.",
       help: "Need help choosing?",
       contact: "Let’s talk",
       disclaimer:
         "Feeding requirements vary by animal. Please follow the product label and consult a qualified veterinarian for guidance.",
+      stepsLink: "See six steps to better milk production",
       askAbout: "Ask us about {{name}}",
       items: {
         annapurna: {
@@ -107,37 +108,79 @@ export const resources = {
         },
       },
     },
-    about: {
-      eyebrow: "A LITTLE ABOUT US",
-      titleFirst: "Good things grow",
-      titleSecond: "from good care.",
+    productionSteps: {
+      eyebrow: "DAIRY CARE, STEP BY STEP",
+      titleFirst: "Six steps to",
+      titleSecond: "better milk production.",
       copy:
-        "Krushi Kranti Agrovet is committed to supporting dairy farmers with balanced animal nutrition, practical guidance and a belief in better farming futures.",
-      imageAlt: "A dairy farmer and cow, representing the farming families Krushi Kranti serves",
-      imageCaption: "Growing with the people who grow us.",
-      badgeFirst: "Farmer",
-      badgeSecond: "first, always.",
+        "A practical routine starts with understanding your animal, choosing feed carefully and caring for its environment.",
+      note:
+        "Feed needs vary by animal and stage. Follow the product label and consult a qualified veterinarian for individual advice.",
+      items: {
+        assess: {
+          title: "Know your animal",
+          copy: "Assess the animal’s needs based on its age, body condition and stage of production.",
+        },
+        advice: {
+          title: "Ask the right experts",
+          copy: "Seek guidance from a Krushi Kranti representative and a qualified veterinary professional.",
+        },
+        choose: {
+          title: "Choose suitable feed",
+          copy: "Select the right cattle feed for your animal with proper guidance.",
+        },
+        portion: {
+          title: "Feed the right portion",
+          copy: "Manage the daily ration with suitable portions, following the product label and expert advice.",
+        },
+        cleanliness: {
+          title: "Keep the shed clean",
+          copy: "Maintain cleanliness and good cattle-shed management as part of everyday animal care.",
+        },
+        milkQuality: {
+          title: "Support milk and quality",
+          copy: "Balanced nutrition and good care can support milk production and milk-fat and SNF levels.",
+        },
+      },
+    },
+    about: {
+      eyebrow: "ROOTED IN MAHARASHTRA",
+      titleFirst: "Alongside the",
+      titleSecond: "dairy community.",
+      copy:
+        "Krushi Kranti Agrovet works alongside dairy farmers across Maharashtra to support healthy cattle and stronger livelihoods. We strive to help farmers become leading milk producers and build a progressive, self-reliant and sustainable dairy future.",
+      imageAlt: "A dairy farmer with his cow, representing the dairy families Krushi Kranti serves",
+      imageCaption: "With the people who care for every herd.",
+      badgeFirst: "Dairy",
+      badgeSecond: "farmers first.",
       values: {
         nutritionTitle: "Nutrition with purpose",
-        nutritionCopy: "Thoughtful feed choices for the different needs of your herd.",
+        nutritionCopy: "Cattle feed options for milking cows, calves and heifers.",
         careTitle: "Care through every stage",
-        careCopy: "From a calf’s first weeks to the transition before calving.",
-        farmerTitle: "Here for our farmers",
-        farmerCopy: "A team that understands the everyday work behind every farm.",
+        careCopy: "Nutrition choices for the needs of a dairy herd at each stage.",
+        farmerTitle: "Here for dairy farmers",
+        farmerCopy: "A team that understands the daily rhythm of dairy work.",
       },
       teamButton: "Get to know our team",
-      missionEyebrow: "OUR PURPOSE",
-      missionTitle: "Helping dairy farms grow stronger, one day at a time.",
-      missionCopy: "Better animal care. Confident farmers. A brighter future for farming.",
+      directorRole: "Company Director",
+      directorName: "Mr. Revan Jadhav",
+      missionEyebrow: "OUR MISSION",
+      missionTitle: "Empower farmers to build thriving dairy businesses.",
+      missionCopy:
+        "We work to provide quality products, modern technology, practical guidance and useful information—helping farmers improve productivity, manage costs, grow profitability and build sustainable dairy businesses.",
+      visionEyebrow: "OUR VISION",
+      visionTitle: "A trusted leader in animal nutrition.",
+      visionCopy:
+        "To become the world’s most trusted and leading animal-feed brand, with the ambition to be No. 1 globally.",
     },
     distributor: {
       eyebrow: "GROW WITH KRUSHI KRANTI",
-      titleFirst: "Let’s build something",
-      titleSecond: "good, together.",
+      titleFirst: "Build your dairy",
+      titleSecond: "feed business.",
       intro:
-        "Interested in becoming a Krushi Kranti distributor? Tell us about yourself, your business and the area you serve. Our team will get in touch to discuss the next steps.",
-      noteTitle: "Rooted in Maharashtra",
-      noteCopy: "We’re keen to meet local farming partners.",
+        "Interested in distributing Krushi Kranti cattle feed? Tell us about your business and the dairy communities you serve. Our team will get in touch to discuss the next steps.",
+      noteTitle: "Serving dairy communities",
+      noteCopy: "We’re keen to meet local cattle-feed partners.",
       sections: {
         personal: "Your details",
         business: "Your business",
@@ -195,6 +238,10 @@ export const resources = {
           "Your experience, customer network or any questions for our team…",
         consent:
           "I agree that Krushi Kranti Agrovet may contact me about my distributor application and store these details in its Google Sheet for onboarding follow-up.",
+        close: "Close distributor application",
+        back: "Back",
+        next: "Continue",
+        stepProgress: "Step {{current}} of {{total}}",
         submit: "Submit distributor application",
         sending: "Sending application…",
         privacy:
@@ -268,12 +315,12 @@ export const resources = {
       },
     },
     journal: {
-      eyebrow: "FIELD NOTES",
-      titleFirst: "A little knowledge.",
-      titleSecond: "A lot of good.",
+      eyebrow: "DAIRY CARE & NUTRITION",
+      titleFirst: "Practical notes.",
+      titleSecond: "For dairy life.",
       copy:
-        "Practical ideas for everyday dairy farming, healthier animals and making informed feed choices.",
-      aside: "Notes for the people who know their herd best.",
+        "Clear, practical guidance on cattle feed, herd care and the everyday work of dairy farmers.",
+      aside: "For the people who care for every herd.",
       artLabel: "THE KRUSHI KRANTI JOURNAL",
       readTime: "{{count}} min read",
       readStory: "Read story",
@@ -286,9 +333,9 @@ export const resources = {
           description:
             "The right feed depends on an animal’s age, body condition and stage of production—not just the quantity of milk.",
           body: [
-            "Start with the animal, not the bag. A calf, a growing heifer, a pregnant cow and a high-yielding milch cow all have different nutritional needs.",
+            "Start with the animal, not just the bag. A calf, a growing heifer, a pregnant cow and a milking cow each have different nutritional needs.",
             "Think of concentrate feed as one part of a complete ration. Good-quality green fodder, dry fodder and clean water matter just as much. Introduce feed changes gradually and follow the serving guidance on the product.",
-            "When you are unsure, speak with a qualified local veterinarian or a Krushi Kranti representative. They can help you choose a feeding plan that suits your animal and your farm.",
+            "When you are unsure, speak with a qualified local veterinarian or a Krushi Kranti representative. They can help you choose a feeding plan that suits your animal and dairy routine.",
           ],
         },
         care: {
@@ -303,7 +350,7 @@ export const resources = {
           ],
         },
         calving: {
-          category: "FARMER FIRST",
+          category: "DAIRY FARMER CARE",
           title: "Getting ready for the weeks before calving",
           description:
             "A little preparation before calving helps farmers provide calmer, more considered care for their animals.",
@@ -316,15 +363,15 @@ export const resources = {
       },
     },
     contact: {
-      eyebrow: "LET’S TALK FARMING",
-      titleFirst: "Good questions",
-      titleSecond: "make good things grow.",
+      eyebrow: "LET’S TALK DAIRY NUTRITION",
+      titleFirst: "Your herd matters.",
+      titleSecond: "Let’s talk feed.",
       copy:
-        "Want help finding the right feed, or simply want to know more? Leave us a note. We’d love to hear from you.",
+        "Looking for cattle feed for your herd, or want to learn more about our range? Send us a message—we’d be glad to help.",
       callLabel: "GIVE US A CALL",
       locationFirst: "Rooted in Maharashtra.",
       locationSecond: "Growing alongside local dairy farmers.",
-      formEyebrow: "YOUR FARM, YOUR STORY",
+      formEyebrow: "YOUR HERD, YOUR NEEDS",
       formTitle: "How can we help?",
       formCopy:
         "Share a few details and we’ll continue the conversation on WhatsApp.",
@@ -334,7 +381,7 @@ export const resources = {
       phonePlaceholder: "+91 98765 43210",
       interest: "I’d like to know about",
       interestPlaceholder: "Choose a product or topic",
-      generalGuidance: "General farm nutrition guidance",
+      generalGuidance: "Cattle feed and dairy nutrition guidance",
       becomingDealer: "Becoming a dealer",
       message: "A little more about what you need",
       messagePlaceholder: "Tell us what’s on your mind…",
@@ -353,11 +400,11 @@ export const resources = {
     },
     footer: {
       description:
-        "Thoughtful animal nutrition.\nA better way forward for dairy farms.",
+        "Complete cattle feed.\nMade with dairy farmers in mind.",
       explore: "EXPLORE",
       connect: "LET’S CONNECT",
       copyright: "© {{year}} Krushi Kranti Agrovet Pvt. Ltd.",
-      closing: "Made with care for the people who keep us growing.",
+      closing: "With care for dairy farmers and their herds.",
       backToTop: "Back to top",
       instagram: "Krushi Kranti on Instagram",
       facebook: "Krushi Kranti on Facebook",
@@ -366,13 +413,13 @@ export const resources = {
   },
   mr: {
     meta: {
-      title: "कृषी क्रांती अ‍ॅग्रोव्हेट | उत्तम पशुपोषण, समृद्ध शेती",
+      title: "कृषी क्रांती अ‍ॅग्रोव्हेट | दुग्धव्यवसायासाठी पशुखाद्य",
       description:
-        "निरोगी पशुधन आणि भरभराटीच्या दुग्धव्यवसायासाठी संतुलित पशुखाद्य. कृषी क्रांती अ‍ॅग्रोव्हेटच्या पशुखाद्य उत्पादनांची माहिती पहा.",
+        "दूध उत्पादक शेतकरी, दूध देणाऱ्या गायी, वासरे आणि कालवडींसाठी संतुलित पशुखाद्य व पोषण मार्गदर्शन. कृषी क्रांतीची उत्पादन श्रेणी पहा.",
     },
-    brand: { tagline: "अ‍ॅग्रोव्हेट · एकत्रित प्रगती", homeLabel: "कृषी क्रांती अ‍ॅग्रोव्हेट मुख्यपृष्ठ" },
+    brand: { tagline: "दुग्धपोषण · काळजीपूर्वक", homeLabel: "कृषी क्रांती अ‍ॅग्रोव्हेट मुख्यपृष्ठ" },
     header: {
-      tagline: "तुमच्या शेतीच्या प्रगतीसाठी पोषण.",
+      tagline: "दूध उत्पादक शेतकरी आणि त्यांच्या कळपासाठी.",
       navLabel: "मुख्य नेव्हिगेशन",
       openMenu: "नेव्हिगेशन उघडा",
       closeMenu: "नेव्हिगेशन बंद करा",
@@ -388,38 +435,39 @@ export const resources = {
       contact: "संपर्क",
     },
     hero: {
-      eyebrow: "काळजीतून पोषण. प्रगतीसाठी साथ.",
-      titleFirst: "उत्तम पोषण.",
-      titleSecond: "समृद्ध शेती.",
+      eyebrow: "दुग्धजनावरांसाठी संतुलित पोषण",
+      titleFirst: "सुदृढ कळप.",
+      titleSecond: "समृद्ध दुग्धव्यवसाय.",
       copy:
-        "तुमच्या जनावरांच्या प्रत्येक टप्प्यासाठी संतुलित पशुखाद्य—तुमच्या प्रगतीच्या प्रत्येक पावलावर आमची साथ.",
+        "दूध देणाऱ्या गायी, वासरे आणि कालवडींसाठी संतुलित पशुखाद्य—दूध उत्पादक शेतकऱ्यांच्या रोजच्या गरजांसाठी.",
       productsButton: "आमची उत्पादने पहा",
       aboutButton: "आमच्याविषयी जाणून घ्या",
-      proof: "संपूर्ण आणि संतुलित पशुपोषण",
+      proof: "तुमच्या दुग्धजनावरांसाठी संपूर्ण खाद्य श्रेणी",
       imageAlt: "दुग्धव्यवसाय करणारे शेतकरी, त्यांची गाय आणि कृषी क्रांतीचे पशुखाद्य",
-      imageNoteTitle: "प्रत्येक घासात काळजी.",
-      imageNoteCopy: "शेतीसाठी योग्य पशुपोषण.",
-      stampLine: "शेतकऱ्यांसाठी",
-      stampWord: "खास",
-      bottomLine: "उत्तम पोषणातून समृद्धीचा पाया घडतो.",
+      imageNoteTitle: "प्रत्येक टप्प्यासाठी पोषण.",
+      imageNoteCopy: "वासरांपासून दूध देणाऱ्या गायींपर्यंत.",
+      stampLine: "दुग्ध",
+      stampWord: "व्यवसाय",
+      bottomLine: "उत्तम पोषण. समृद्ध दुग्धव्यवसाय.",
       scrollLabel: "उत्पादनांकडे जा",
     },
     promise: {
-      stages: "प्रत्येक टप्प्यासाठी पोषण",
-      dairy: "दुग्धव्यवसायासाठी उपयुक्त",
-      farmers: "शेतकरी प्रथम, नेहमी",
+      stages: "वासरांपासून दूध देणाऱ्या गायींपर्यंत",
+      dairy: "संपूर्ण पशुखाद्य श्रेणी",
+      farmers: "दूध उत्पादक शेतकऱ्यांसाठी",
     },
     products: {
-      eyebrow: "आमची पशुखाद्य उत्पादने",
+      eyebrow: "तुमच्या दुग्धजनावरांसाठी पोषण",
       titleFirst: "प्रत्येक टप्प्यासाठी",
-      titleSecond: "योग्य काळजी.",
+      titleSecond: "योग्य पशुखाद्य.",
       feedBagAlt: "पशुखाद्याचे पाकीट",
       copy:
-        "प्रत्येक जनावराची गरज वेगळी असते. वासरांपासून ते गाभण आणि दूध देणाऱ्या गायींपर्यंत—प्रत्येक टप्प्यासाठी योग्य पोषण निवडा.",
+        "वासरे, वाढणाऱ्या कालवडी, दूध देणाऱ्या गायी आणि वेतापूर्वीच्या काळासाठी कृषी क्रांतीची संपूर्ण पशुखाद्य श्रेणी पहा.",
       help: "उत्पादन निवडण्यासाठी मदत हवी?",
       contact: "आमच्याशी बोला",
       disclaimer:
         "प्रत्येक जनावराची खाद्याची गरज वेगळी असते. उत्पादनाच्या पाकिटावरील सूचना पाळा आणि पात्र पशुवैद्यकांचा सल्ला घ्या.",
+      stepsLink: "दूध उत्पादनासाठी सहा पायऱ्या पहा",
       askAbout: "{{name}} बद्दल विचारा",
       items: {
         annapurna: {
@@ -472,37 +520,79 @@ export const resources = {
         },
       },
     },
-    about: {
-      eyebrow: "आमच्याविषयी थोडेसे",
-      titleFirst: "चांगली काळजी",
-      titleSecond: "समृद्धी घडवते.",
+    productionSteps: {
+      eyebrow: "दुग्धव्यवसायासाठी टप्प्याटप्प्याने मार्गदर्शन",
+      titleFirst: "दूध उत्पादनासाठी",
+      titleSecond: "सहा महत्त्वाच्या पायऱ्या.",
       copy:
-        "संतुलित पशुपोषण, उपयुक्त मार्गदर्शन आणि दुग्धव्यवसायाच्या उज्ज्वल भविष्यासाठी कृषी क्रांती अ‍ॅग्रोव्हेट शेतकऱ्यांच्या साथीने काम करते.",
-      imageAlt: "कृषी क्रांतीसोबत प्रगती करणारे दुग्धव्यवसायातील शेतकरी आणि त्यांची गाय",
-      imageCaption: "आम्हाला घडवणाऱ्या शेतकऱ्यांसोबत प्रगती.",
-      badgeFirst: "शेतकरी",
-      badgeSecond: "प्रथम, नेहमी.",
+        "जनावराच्या गरजा समजून घेणे, योग्य पशुखाद्य निवडणे आणि स्वच्छ गोठ्याची काळजी घेणे—इथून सुरुवात करा.",
+      note:
+        "प्रत्येक जनावराची आणि टप्प्याची खाद्याची गरज वेगळी असते. पाकिटावरील सूचना पाळा आणि वैयक्तिक सल्ल्यासाठी पात्र पशुवैद्यकांशी संपर्क साधा.",
+      items: {
+        assess: {
+          title: "जनावराची गरज ओळखा",
+          copy: "जनावराचे वय, शरीराची स्थिती आणि दूध देण्याचा टप्पा लक्षात घेऊन त्याच्या गरजांचे मूल्यांकन करा.",
+        },
+        advice: {
+          title: "तज्ज्ञांचा सल्ला घ्या",
+          copy: "कृषी क्रांतीच्या प्रतिनिधींसोबत पात्र पशुवैद्यकीय तज्ज्ञांचा सल्ला घ्या.",
+        },
+        choose: {
+          title: "योग्य पशुखाद्य निवडा",
+          copy: "योग्य मार्गदर्शन घेऊन जनावरासाठी अनुरूप पशुखाद्य निवडा.",
+        },
+        portion: {
+          title: "योग्य प्रमाणात खाद्य द्या",
+          copy: "पाकिटावरील सूचना आणि तज्ज्ञांचा सल्ला पाळून दररोजचे खाद्य योग्य प्रमाणात द्या.",
+        },
+        cleanliness: {
+          title: "गोठा स्वच्छ ठेवा",
+          copy: "जनावरांच्या रोजच्या काळजीचा भाग म्हणून स्वच्छता आणि गोठ्याचे योग्य व्यवस्थापन ठेवा.",
+        },
+        milkQuality: {
+          title: "दूध आणि गुणवत्तेला साथ",
+          copy: "संतुलित पोषण आणि योग्य निगा दूध उत्पादन तसेच फॅट आणि SNF पातळीला मदत करू शकते.",
+        },
+      },
+    },
+    about: {
+      eyebrow: "महाराष्ट्राच्या मातीतून",
+      titleFirst: "दूध उत्पादक",
+      titleSecond: "शेतकऱ्यांसोबत.",
+      copy:
+        "महाराष्ट्रातील दूध उत्पादक शेतकरी, त्यांच्या जनावरांचे आरोग्य आणि त्यांच्या कुटुंबाच्या उपजीविकेला साथ देण्यासाठी कृषी क्रांती अ‍ॅग्रोव्हेट काम करते. शेतकऱ्यांना आघाडीचे दूध उत्पादक बनण्यास आणि प्रगत, स्वावलंबी व शाश्वत दुग्धव्यवसाय उभारण्यास मदत करणे हे आमचे ध्येय आहे.",
+      imageAlt: "दुग्धव्यवसाय करणारे शेतकरी आणि त्यांची गाय",
+      imageCaption: "प्रत्येक कळपाची काळजी घेणाऱ्यांसोबत.",
+      badgeFirst: "दूध उत्पादक",
+      badgeSecond: "शेतकरी प्रथम.",
       values: {
         nutritionTitle: "उद्देशपूर्ण पशुपोषण",
-        nutritionCopy: "तुमच्या कळपाच्या वेगवेगळ्या गरजांसाठी विचारपूर्वक पशुखाद्य.",
+        nutritionCopy: "दूध देणाऱ्या गायी, वासरे आणि कालवडींसाठी पशुखाद्य.",
         careTitle: "प्रत्येक टप्प्यावर काळजी",
-        careCopy: "वासराच्या सुरुवातीच्या दिवसांपासून वेतापूर्वीच्या काळापर्यंत.",
-        farmerTitle: "शेतकऱ्यांच्या साथीला",
-        farmerCopy: "शेतीतील रोजच्या मेहनतीची जाण असलेली आमची टीम.",
+        careCopy: "दुग्धजनावरांच्या प्रत्येक वयानुसार पोषणाचे पर्याय.",
+        farmerTitle: "दूध उत्पादक शेतकऱ्यांसाठी",
+        farmerCopy: "दुग्धव्यवसायातील रोजच्या कामाची जाण असलेली आमची टीम.",
       },
       teamButton: "आमच्या टीमला भेटा",
+      directorRole: "कंपनी संचालक",
+      directorName: "श्री. रेवण जाधव",
       missionEyebrow: "आमचे ध्येय",
-      missionTitle: "दररोज दुग्धव्यवसायाला अधिक सक्षम बनवणे.",
-      missionCopy: "जनावरांची उत्तम काळजी. आत्मविश्वासू शेतकरी. शेतीचे उज्ज्वल भविष्य.",
+      missionTitle: "शेतकऱ्यांचा दुग्धव्यवसाय सक्षम करणे.",
+      missionCopy:
+        "गुणवत्तापूर्ण उत्पादने, आधुनिक तंत्रज्ञान, उपयुक्त मार्गदर्शन आणि माहिती देऊन उत्पादकता वाढवणे, खर्चाचे व्यवस्थापन करणे, नफा वाढवणे आणि शाश्वत दुग्धव्यवसाय उभारणे यासाठी आम्ही प्रयत्नशील आहोत.",
+      visionEyebrow: "आमची दृष्टी",
+      visionTitle: "पशुपोषणातील विश्वासार्ह अग्रणी ब्रँड.",
+      visionCopy:
+        "जगातील सर्वाधिक विश्वासार्ह आणि अग्रगण्य पशुखाद्य ब्रँड बनणे, तसेच जागतिक स्तरावर क्रमांक एक होण्याचे ध्येय ठेवणे.",
     },
     distributor: {
       eyebrow: "कृषी क्रांतीसोबत प्रगती करा",
-      titleFirst: "चला, एकत्र घडवूया",
-      titleSecond: "उज्ज्वल भविष्य.",
+      titleFirst: "दुग्धखाद्याचा",
+      titleSecond: "व्यवसाय वाढवा.",
       intro:
-        "कृषी क्रांतीचे वितरक होण्यास इच्छुक आहात? तुमच्याविषयी, तुमच्या व्यवसायाविषयी आणि तुम्ही सेवा देत असलेल्या भागाविषयी माहिती द्या. पुढील प्रक्रियेबाबत चर्चा करण्यासाठी आमची टीम तुमच्याशी संपर्क साधेल.",
-      noteTitle: "महाराष्ट्राच्या मातीत रुजलेले",
-      noteCopy: "स्थानिक शेती भागीदारांना भेटण्यास आम्ही उत्सुक आहोत.",
+        "कृषी क्रांतीच्या पशुखाद्याचे वितरक व्हायचे आहे? तुमच्या व्यवसायाविषयी आणि तुम्ही सेवा देत असलेल्या दुग्धव्यवसायातील भागांविषयी सांगा. पुढील प्रक्रियेसाठी आमची टीम तुमच्याशी संपर्क साधेल.",
+      noteTitle: "दुग्धव्यवसायातील समुदायांसाठी",
+      noteCopy: "स्थानिक पशुखाद्य वितरक भागीदारांना भेटण्यास उत्सुक.",
       sections: {
         personal: "तुमची माहिती",
         business: "तुमचा व्यवसाय",
@@ -560,6 +650,10 @@ export const resources = {
           "तुमचा अनुभव, ग्राहकवर्ग किंवा आमच्या टीमसाठी काही प्रश्न…",
         consent:
           "माझ्या वितरक अर्जाबाबत कृषी क्रांती अ‍ॅग्रोव्हेटने माझ्याशी संपर्क साधावा आणि पुढील प्रक्रियेसाठी ही माहिती त्यांच्या Google Sheet मध्ये साठवावी, यास माझी संमती आहे.",
+        close: "वितरक अर्ज बंद करा",
+        back: "मागे",
+        next: "पुढे चला",
+        stepProgress: "टप्पा {{current}} / {{total}}",
         submit: "वितरक अर्ज पाठवा",
         sending: "अर्ज पाठवत आहोत…",
         privacy:
@@ -633,12 +727,12 @@ export const resources = {
       },
     },
     journal: {
-      eyebrow: "शेतीविषयक माहिती",
-      titleFirst: "थोडी माहिती.",
-      titleSecond: "मोठा फायदा.",
+      eyebrow: "दुग्धव्यवसाय आणि पशुपोषण",
+      titleFirst: "उपयुक्त माहिती.",
+      titleSecond: "दुग्धव्यवसायासाठी.",
       copy:
-        "दुग्धव्यवसाय, जनावरांची काळजी आणि योग्य पशुखाद्य निवडण्यासाठी उपयुक्त माहिती.",
-      aside: "आपल्या कळपाला उत्तम जाणणाऱ्या शेतकऱ्यांसाठी खास.",
+        "पशुखाद्य, कळपाची काळजी आणि दूध उत्पादक शेतकऱ्यांच्या रोजच्या कामासाठी सोपे मार्गदर्शन.",
+      aside: "आपल्या कळपाची काळजी घेणाऱ्या प्रत्येकासाठी.",
       artLabel: "कृषी क्रांती ब्लॉग",
       readTime: "{{count}} मिनिटे वाचन",
       readStory: "लेख वाचा",
@@ -651,9 +745,9 @@ export const resources = {
           description:
             "योग्य पशुखाद्य जनावराचे वय, प्रकृती आणि उत्पादनाचा टप्पा यावर ठरते—फक्त दूध उत्पादनावर नाही.",
           body: [
-            "पशुखाद्याची निवड करताना आधी जनावराची गरज समजून घ्या. वासरू, वाढणारी कालवड, गाभण गाय आणि जास्त दूध देणारी गाय—प्रत्येकाच्या पोषणाची गरज वेगळी असते.",
+            "पशुखाद्य निवडताना आधी जनावराची गरज समजून घ्या. वासरू, वाढणारी कालवड, गाभण गाय आणि दूध देणारी गाय—प्रत्येकाच्या पोषणाची गरज वेगळी असते.",
             "संपूर्ण आहारामध्ये पशुखाद्याबरोबर चांगला हिरवा चारा, सुका चारा आणि स्वच्छ पाणीही महत्त्वाचे असते. खाद्यात बदल हळूहळू करा आणि पाकिटावरील खुराकाच्या सूचना पाळा.",
-            "योग्य खाद्य निवडताना शंका असल्यास पात्र पशुवैद्यक किंवा कृषी क्रांतीच्या प्रतिनिधींचा सल्ला घ्या. तुमच्या जनावरांना आणि शेतीला योग्य असा खुराक ठरवण्यासाठी ते मदत करू शकतात.",
+            "योग्य खाद्य निवडताना शंका असल्यास पात्र पशुवैद्यक किंवा कृषी क्रांतीच्या प्रतिनिधींचा सल्ला घ्या. तुमच्या जनावरांना आणि दुग्धव्यवसायाला योग्य असा खुराक ठरवण्यासाठी ते मदत करू शकतात.",
           ],
         },
         care: {
@@ -668,7 +762,7 @@ export const resources = {
           ],
         },
         calving: {
-          category: "शेतकरी प्रथम",
+          category: "दुग्धशेतकऱ्यांसाठी",
           title: "वेतापूर्वीच्या आठवड्यांसाठी तयारी",
           description:
             "वेतापूर्वी थोडी तयारी केल्यास जनावरांची अधिक शांतपणे आणि काळजीपूर्वक देखभाल करता येते.",
@@ -681,15 +775,15 @@ export const resources = {
       },
     },
     contact: {
-      eyebrow: "चला, शेतीविषयी बोलूया",
-      titleFirst: "प्रत्येक प्रश्नातून",
-      titleSecond: "नवी सुरुवात होते.",
+      eyebrow: "दुग्धपोषणाविषयी बोलूया",
+      titleFirst: "तुमचा कळप महत्त्वाचा.",
+      titleSecond: "पशुखाद्याविषयी बोला.",
       copy:
-        "योग्य पशुखाद्य निवडण्यासाठी मदत हवी आहे किंवा अधिक माहिती जाणून घ्यायची आहे? आम्हाला संदेश पाठवा—आम्हाला तुमच्याशी बोलायला आवडेल.",
+        "तुमच्या कळपासाठी पशुखाद्य हवे आहे किंवा आमच्या उत्पादनांविषयी अधिक जाणून घ्यायचे आहे? आम्हाला संदेश पाठवा—आम्ही मदतीसाठी आहोत.",
       callLabel: "आम्हाला फोन करा",
       locationFirst: "महाराष्ट्राच्या मातीत रुजलेले.",
       locationSecond: "स्थानिक दुग्धव्यवसायातील शेतकऱ्यांसोबत प्रगती.",
-      formEyebrow: "तुमची शेती, तुमची गोष्ट",
+      formEyebrow: "तुमचा कळप, तुमच्या गरजा",
       formTitle: "आम्ही कशी मदत करू?",
       formCopy: "माहिती द्या; पुढील संवाद व्हॉट्सअ‍ॅपवर करूया.",
       name: "तुमचे नाव",
@@ -698,7 +792,7 @@ export const resources = {
       phonePlaceholder: "+९१ ९८७६५ ४३२१०",
       interest: "तुम्हाला कोणती माहिती हवी आहे?",
       interestPlaceholder: "उत्पादन किंवा विषय निवडा",
-      generalGuidance: "पशुपोषणाविषयी सर्वसाधारण मार्गदर्शन",
+      generalGuidance: "पशुखाद्य आणि दुग्धपोषणाविषयी मार्गदर्शन",
       becomingDealer: "वितरक होण्याबाबत माहिती",
       message: "तुम्हाला काय जाणून घ्यायचे आहे?",
       messagePlaceholder: "तुमचा प्रश्न इथे लिहा…",
@@ -717,11 +811,11 @@ export const resources = {
     },
     footer: {
       description:
-        "विचारपूर्वक पशुपोषण.\nदुग्धव्यवसायाच्या प्रगतीचा नवा मार्ग.",
+        "संपूर्ण पशुखाद्य.\nदूध उत्पादक शेतकऱ्यांसाठी.",
       explore: "माहिती",
       connect: "आमच्याशी संपर्क",
       copyright: "© {{year}} कृषी क्रांती अ‍ॅग्रोव्हेट प्रा. लि.",
-      closing: "शेतीला पुढे नेणाऱ्या प्रत्येक शेतकऱ्याच्या साथीने.",
+      closing: "दूध उत्पादक शेतकरी आणि त्यांच्या कळपाच्या साथीने.",
       backToTop: "पुन्हा वर जा",
       instagram: "इन्स्टाग्रामवर कृषी क्रांती",
       facebook: "फेसबुकवर कृषी क्रांती",
