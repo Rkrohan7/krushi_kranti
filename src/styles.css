@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap");
 
 :root {
   font-family: "DM Sans", sans-serif;
@@ -2796,6 +2796,57 @@ img {
 
   .distributor-form__actions .distributor-form__submit {
     width: auto;
+  }
+}
+
+html[lang="mr"] {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+  --heading: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+}
+
+html[lang="mr"] body,
+html[lang="mr"] button,
+html[lang="mr"] input,
+html[lang="mr"] select,
+html[lang="mr"] textarea {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+}
+
+html[lang="mr"] body * {
+  letter-spacing: normal;
+}
+
+html[lang="mr"] .hero h1,
+html[lang="mr"] .section-heading h2,
+html[lang="mr"] .contact h2 {
+  font-size: clamp(36px, 4vw, 48px);
+  line-height: 1.45;
+}
+
+html[lang="mr"] .hero__eyebrow,
+html[lang="mr"] .eyebrow {
+  line-height: 1.7;
+}
+
+html[lang="mr"] .production-step h3,
+html[lang="mr"] .purpose-card h3,
+html[lang="mr"] .product-card h3 {
+  line-height: 1.6;
+}
+
+html[lang="mr"] .production-step p,
+html[lang="mr"] .purpose-card p,
+html[lang="mr"] .value-card p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@media (max-width: 820px) {
+  html[lang="mr"] .hero h1,
+  html[lang="mr"] .section-heading h2,
+  html[lang="mr"] .contact h2 {
+    font-size: clamp(32px, 8vw, 42px);
+    line-height: 1.45;
   }
 }
 
